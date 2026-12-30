@@ -1,0 +1,6 @@
+{
+  "name": "BitShift Lab",
+  "description": "Interactive C and C++ bitwise shift operator visualizer supporting 8-bit through 256-bit integers with animated bit lanes, signed and unsigned rules, and step-by-step calculation walkthroughs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
